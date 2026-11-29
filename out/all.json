@@ -89757,5 +89757,53 @@
     "posted": "Nov 24",
     "scraped_at": "2026-11-27T21:19:57",
     "url": "https://go.vansh.nyc/1LW?s=y"
+  },
+  {
+    "id": "a5d6e62f6a2f6341",
+    "company": "Honeywell",
+    "title": "Software Engineer Co-Op - Spring/Summer 2027",
+    "location": "Pittsford, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "72d",
+    "scraped_at": "2026-11-29T02:48:16",
+    "url": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/158088"
+  },
+  {
+    "id": "6e207000da0f8d69",
+    "company": "Pinterest",
+    "title": "Software Engineer Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 2,
+    "source": "github_readme",
+    "posted": "Nov 28",
+    "scraped_at": "2026-11-29T02:48:16",
+    "url": "https://go.vansh.nyc/1M4?s=y"
+  },
+  {
+    "id": "2d53acd315ec94ad",
+    "company": "Soch, Inc",
+    "title": "Angular Developer - Intern",
+    "location": "Richmond, VA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-28",
+    "scraped_at": "2026-11-29T02:48:16",
+    "url": "https://jobright.ai/jobs/info/6b0b73f435efce80a22a325b"
+  },
+  {
+    "id": "a869db481d523262",
+    "company": "TikTok",
+    "title": "Agentic AI Decision Platform Software Engineer - Intern (TikTok BRIC) - 2027 Start (PhD)",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-11-28",
+    "scraped_at": "2026-11-29T02:48:16",
+    "url": "https://jobright.ai/jobs/info/6b0aa7e65f0c27a3a3ceebed"
   }
 ]
