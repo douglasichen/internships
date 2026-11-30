@@ -89805,5 +89805,17 @@
     "posted": "2026-11-28",
     "scraped_at": "2026-11-29T02:48:16",
     "url": "https://jobright.ai/jobs/info/6b0aa7e65f0c27a3a3ceebed"
+  },
+  {
+    "id": "bf22ac8cea8dfdc8",
+    "company": "BarkReply",
+    "title": "Software Engineer Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-29",
+    "scraped_at": "2026-11-29T18:38:19",
+    "url": "https://jobright.ai/jobs/info/6b0c9499ab74e9fc7aef188b"
   }
 ]
