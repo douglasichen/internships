@@ -90537,5 +90537,41 @@
     "posted": "",
     "scraped_at": "2026-12-01T03:25:42",
     "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Backend-Engineer-Intern--AI-Agent-_R108442"
+  },
+  {
+    "id": "e5e67abc46719a27",
+    "company": "Bandwidth Inc.",
+    "title": "Data Platform Engineer Intern - Summer 2027",
+    "location": "Raleigh, NC",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T09:05:04",
+    "url": "https://jobright.ai/jobs/info/6b0ed26eee8438c63c015d65"
+  },
+  {
+    "id": "38eb8def3d21872f",
+    "company": "Propio Language Services",
+    "title": "Software Engineering Intern",
+    "location": "Overland Park, KS",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-09-22",
+    "scraped_at": "2026-12-01T09:05:04",
+    "url": "https://jobright.ai/jobs/info/6afcc7c3e0cdcfc91142fad7"
+  },
+  {
+    "id": "84e404e2fee5d801",
+    "company": "The Campbell's Company",
+    "title": "Data Engineer - Operational Support (Co-op)",
+    "location": "Camden, NJ",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T09:05:04",
+    "url": "https://jobright.ai/jobs/info/6a2c15dafc064474905481d0"
   }
 ]
