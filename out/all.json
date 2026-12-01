@@ -90489,5 +90489,53 @@
     "posted": "2026-11-29",
     "scraped_at": "2026-12-01T00:41:20",
     "url": "https://jobright.ai/jobs/info/6b0e50587e6652edfa949f3b"
+  },
+  {
+    "id": "f3dde8318e82e209",
+    "company": "Robinhood",
+    "title": "Software Engineering Intern, iOS (Summer 2027)",
+    "location": "Menlo Park, CA",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-01T03:25:42",
+    "url": "https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735"
+  },
+  {
+    "id": "e937741a817b28cd",
+    "company": "Nvidia",
+    "title": "Business Operations Innovation Intern, Software and Services Operations \u2013 2027",
+    "location": "US, CA, Santa Clara",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-01T03:25:42",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794"
+  },
+  {
+    "id": "5f82aca6cbf5a3eb",
+    "company": "Qualcomm",
+    "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
+    "location": "Markham, Ontario, Canada",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-01T03:25:42",
+    "url": "https://app.eightfold.ai/careers/job/446722433802"
+  },
+  {
+    "id": "3a34555e3dda6214",
+    "company": "Tencent",
+    "title": "Backend Engineer Intern (AI Agent)",
+    "location": "Singapore-CapitaSky",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-01T03:25:42",
+    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/Singapore-CapitaSky/Backend-Engineer-Intern--AI-Agent-_R108442"
   }
 ]
