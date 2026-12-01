@@ -90633,5 +90633,113 @@
     "posted": "2026-12-01",
     "scraped_at": "2026-12-01T12:04:57",
     "url": "https://jobright.ai/jobs/info/6b0eea43b92357529f91edda"
+  },
+  {
+    "id": "86a62c852279c28b",
+    "company": "Lucid Motors",
+    "title": "Intern, IT Infrastructure, Summer 2027",
+    "location": "Newark, CA",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://lucidmotors.com/careers/search/5290758007?gh_jid=5290758007"
+  },
+  {
+    "id": "c0871bea259dc2f8",
+    "company": "ASML",
+    "title": "Firmware Engineer Intern",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "github_readme",
+    "posted": "Dec 01",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://go.vansh.nyc/1NN?s=y"
+  },
+  {
+    "id": "dc9e8b0de3795066",
+    "company": "Lucid Motors",
+    "title": "IT Infrastructure Intern",
+    "location": "Newark, CA",
+    "is_2027": true,
+    "priority": 2,
+    "source": "github_readme",
+    "posted": "Dec 01",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://go.vansh.nyc/1NS?s=y"
+  },
+  {
+    "id": "30cb7e244d51607c",
+    "company": "Moloco",
+    "title": "Machine Learning Engineer Intern",
+    "location": "Menlo Park, CA; Seattle, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 01",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://go.vansh.nyc/1NU?s=y"
+  },
+  {
+    "id": "0005266461f7d5c9",
+    "company": "Moloco",
+    "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+    "location": "Menlo Park, CA; Seattle, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://jobright.ai/jobs/info/6b0f24693537ca63765f435b"
+  },
+  {
+    "id": "a849683f26f41349",
+    "company": "Moloco",
+    "title": "Software Engineer Intern (2027 Summer U.S.)",
+    "location": "Menlo Park, CA; Seattle, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://jobright.ai/jobs/info/6b0f2492e67c242f7793e864"
+  },
+  {
+    "id": "e9bc922755b1f6ec",
+    "company": "Oceaneering",
+    "title": "2027 Software Engineering Intern",
+    "location": "Hanover, MD",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://jobright.ai/jobs/info/6b0f09cbbfbd3c7230fb59eb"
+  },
+  {
+    "id": "39d2eb840d58305f",
+    "company": "Stand Insurance",
+    "title": "Software Engineer Intern, Applied Science (Summer 2027)",
+    "location": "San Francisco, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://startup.jobs/software-engineer-intern-applied-science-summer-2027-stand-insurance-10908021"
+  },
+  {
+    "id": "ab6f3d44bb0923dc",
+    "company": "Texas Instruments",
+    "title": "Machine Learning Research Engineering Intern - Kilby Labs",
+    "location": "Dallas, TX, United States",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-01T14:45:07",
+    "url": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020328"
   }
 ]
