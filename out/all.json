@@ -90285,5 +90285,89 @@
     "posted": "Nov 25",
     "scraped_at": "2026-11-30T19:00:36",
     "url": "https://go.vansh.nyc/1N8?s=y"
+  },
+  {
+    "id": "53c796ce88f59b41",
+    "company": "ByteDance",
+    "title": "Software Engineer Intern, CIS",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "github_readme",
+    "posted": "Nov 30",
+    "scraped_at": "2026-11-30T21:41:55",
+    "url": "https://go.vansh.nyc/1Nj?s=y"
+  },
+  {
+    "id": "105db868129c0541",
+    "company": "Logitech",
+    "title": "Intern, Edge Machine Learning & Embedded Software Intern",
+    "location": "Suzhou, China",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-11-30T21:41:55",
+    "url": "https://logitech.wd5.myworkdayjobs.com/Logitech/job/Suzhou-China/Intern--Edge-Machine-Learning---Embedded-Software-Intern_148867"
+  },
+  {
+    "id": "4d10fdd4baf9e902",
+    "company": "Marketeq Digital Solutions",
+    "title": "AI Frontend Engineer Intern (U.S.A Only)",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-11-30T21:41:55",
+    "url": "https://jobright.ai/jobs/info/6b0e1de60b5cbee9a01ed0ad"
+  },
+  {
+    "id": "c50a213eebfe1ed4",
+    "company": "Philo Homes",
+    "title": "Machine Learning Intern\uff08English-Mandarin\uff09",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-11-30T21:41:55",
+    "url": "https://jobright.ai/jobs/info/6b0e1f603b4fc075c775ce92"
+  },
+  {
+    "id": "6bfa8afb080bb8f1",
+    "company": "Tektronix",
+    "title": "Software Platform Engineering Intern (Summer 2027)",
+    "location": "Beaverton, OR",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-11-30T21:41:55",
+    "url": "https://jobright.ai/jobs/info/6b0e1c4ff91499900ee5c5a5"
+  },
+  {
+    "id": "4519ddb3d37d7038",
+    "company": "Uber Freight",
+    "title": "Software Engineer Intern",
+    "location": "Chicago, IL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Nov 30",
+    "scraped_at": "2026-11-30T21:41:55",
+    "url": "https://go.vansh.nyc/1Nb?s=y"
+  },
+  {
+    "id": "ee072bcf7c9152a9",
+    "company": "Zone Gaming",
+    "title": "Software Engineer Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-11-30T21:41:55",
+    "url": "https://jobright.ai/jobs/info/6b0e2b86f91499900ee5c8f1"
   }
 ]
