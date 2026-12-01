@@ -90573,5 +90573,65 @@
     "posted": "2026-12-01",
     "scraped_at": "2026-12-01T09:05:04",
     "url": "https://jobright.ai/jobs/info/6a2c15dafc064474905481d0"
+  },
+  {
+    "id": "e9ab16a0d15205b4",
+    "company": "Amentum",
+    "title": "DOD SkillBridge Intern - Software Engineering",
+    "location": "Houston, TX",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-12-01T12:04:57",
+    "url": "https://jobright.ai/jobs/info/6b0f0248bfbd3c7230fb53b3"
+  },
+  {
+    "id": "e2e12677bd1e9a41",
+    "company": "Paylocity",
+    "title": "Copy of Implementation Software Engineering - Intern",
+    "location": "Pittsford, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T12:04:57",
+    "url": "https://startup.jobs/copy-of-implementation-software-engineering-intern-paylocity-10919189"
+  },
+  {
+    "id": "b96fd5fde90cca56",
+    "company": "QTS Data Centers",
+    "title": "Summer 2027 Internship: Software Engineering & DevOps",
+    "location": "Ashburn, VA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-12-01T12:04:57",
+    "url": "https://jobright.ai/jobs/info/6b0ee03b9494bbeafd9ae173"
+  },
+  {
+    "id": "70f3d91a1bb75baf",
+    "company": "State Street",
+    "title": "Software Engineer Internship - Full-time (Jan - June 2027)",
+    "location": "Quincy, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-12-01T12:04:57",
+    "url": "https://jobright.ai/jobs/info/6b0ef929ee8438c63c0172b1"
+  },
+  {
+    "id": "65fb9508bf5ab4a7",
+    "company": "WG Business Enterprises, LLC",
+    "title": "Front-End Web Development & Graphic Design Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T12:04:57",
+    "url": "https://jobright.ai/jobs/info/6b0eea43b92357529f91edda"
   }
 ]
