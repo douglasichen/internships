@@ -91209,5 +91209,89 @@
     "posted": "Dec 01",
     "scraped_at": "2026-12-02T04:37:41",
     "url": "https://go.vansh.nyc/1P2?s=y"
+  },
+  {
+    "id": "17bc9d3faea20a5b",
+    "company": "Graphcore",
+    "title": "Cloud Software Engineering Intern",
+    "location": "Gda\u0144sk, Pomeranian Voivodeship, Poland",
+    "is_2027": true,
+    "priority": 3,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-02T10:35:39",
+    "url": "https://job-boards.greenhouse.io/graphcore/jobs/8959826002"
+  },
+  {
+    "id": "c53193eb2e3f8822",
+    "company": "NVIDIA",
+    "title": "Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "speedyapply",
+    "posted": "2d",
+    "scraped_at": "2026-12-02T10:35:39",
+    "url": "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332"
+  },
+  {
+    "id": "c080917b1f9d43f9",
+    "company": "National Information Solutions Cooperative",
+    "title": "Intern - Technical Application Analyst - Financials Software - SQL",
+    "location": "Mandan, ND",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "1d",
+    "scraped_at": "2026-12-02T10:35:39",
+    "url": "https://job-boards.greenhouse.io/nisc/jobs/8430969"
+  },
+  {
+    "id": "4b3a93069fbf0eb1",
+    "company": "Arkansas Blue Cross",
+    "title": "Federal Employee Program Developer Intern",
+    "location": "Little Rock, AR",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "2d",
+    "scraped_at": "2026-12-02T10:35:39",
+    "url": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/abcbs_external_careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890"
+  },
+  {
+    "id": "ce68bf1cc2f0c771",
+    "company": "First PREMIER Bank",
+    "title": "Software Development Intern",
+    "location": "Sioux Falls, SD",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 01",
+    "scraped_at": "2026-12-02T10:35:39",
+    "url": "https://go.vansh.nyc/1Ph?s=y"
+  },
+  {
+    "id": "e6b3c82c5e1c1634",
+    "company": "Rolling Wireless",
+    "title": "Software Engineer Intern",
+    "location": "Budapest, Hungary",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-11-20",
+    "scraped_at": "2026-12-02T10:35:39",
+    "url": "https://startup.jobs/software-engineer-intern-rolling-wireless-10851915"
+  },
+  {
+    "id": "1bdaf74ed51f6e9a",
+    "company": "SkipQ",
+    "title": "Internship-Full Stack Engineer",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-02",
+    "scraped_at": "2026-12-02T10:35:39",
+    "url": "https://jobright.ai/jobs/info/6b0fee7b6aaa284d4e1fe05d"
   }
 ]
