@@ -91173,5 +91173,41 @@
     "posted": "2026-12-01",
     "scraped_at": "2026-12-01T23:34:21",
     "url": "https://jobright.ai/jobs/info/6b0f92eb30338aab090ac540"
+  },
+  {
+    "id": "fef841639cbc0101",
+    "company": "Amazon",
+    "title": "Data Center Engineering Operations Intern, AWS Infrastructure Operations",
+    "location": "MY, 15, Kuala Lumpur",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-02T04:37:41",
+    "url": "https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations"
+  },
+  {
+    "id": "ee10e0f4aba41792",
+    "company": "Esri",
+    "title": "Software Development Intern",
+    "location": "Redlands, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 01",
+    "scraped_at": "2026-12-02T04:37:41",
+    "url": "https://go.vansh.nyc/1OW?s=y"
+  },
+  {
+    "id": "1e2b30b6b758139b",
+    "company": "Publicis Groupe",
+    "title": "Software Engineering Intern",
+    "location": "Irving, TX",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 01",
+    "scraped_at": "2026-12-02T04:37:41",
+    "url": "https://go.vansh.nyc/1P2?s=y"
   }
 ]
