@@ -91125,5 +91125,53 @@
     "posted": "2026-12-01",
     "scraped_at": "2026-12-01T20:42:32",
     "url": "https://jobright.ai/jobs/info/6b0f741c7f9bce3d56c5a5d0"
+  },
+  {
+    "id": "c14129dd93d4cc5f",
+    "company": "Anyware Robotics",
+    "title": "Robotics Infrastructure Software Intern",
+    "location": "Fremont, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T23:34:21",
+    "url": "https://jobright.ai/jobs/info/6b0f9e27a4a88ed18814dd0b"
+  },
+  {
+    "id": "a11e5d120fb49c47",
+    "company": "Calico Life Sciences",
+    "title": "Intern, Machine Learning and Genomics (MS or PhD)",
+    "location": "South San Francisco, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T23:34:21",
+    "url": "https://jobright.ai/jobs/info/6b0f92f57f9bce3d56c5b7ad"
+  },
+  {
+    "id": "b50f3b18dcae2bed",
+    "company": "Calico Life Sciences",
+    "title": "Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD)",
+    "location": "South San Francisco, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T23:34:21",
+    "url": "https://jobright.ai/jobs/info/6b0f92ed30338aab090ac542"
+  },
+  {
+    "id": "1c6e5b52a11c9b62",
+    "company": "Calico Life Sciences",
+    "title": "Intern, Machine Learning for Molecule Design (MS or PhD)",
+    "location": "South San Francisco, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-01T23:34:21",
+    "url": "https://jobright.ai/jobs/info/6b0f92eb30338aab090ac540"
   }
 ]
