@@ -91629,5 +91629,101 @@
     "posted": "2026-12-02",
     "scraped_at": "2026-12-02T18:36:27",
     "url": "https://jobright.ai/jobs/info/6b1088f16aaa284d4e203409"
+  },
+  {
+    "id": "8e1bee1685310ff1",
+    "company": "ByteDance",
+    "title": "AI Storage Research Intern (Infrastructure Storage) - 2027 Start (PhD)",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-02",
+    "scraped_at": "2026-12-02T21:56:54",
+    "url": "https://jobright.ai/jobs/info/6b10baf5277b2b5c22f49143"
+  },
+  {
+    "id": "9202a8c5e9ea5970",
+    "company": "GoFundMe",
+    "title": "Software Engineer Intern, Summer 2027",
+    "location": "San Francisco, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-02",
+    "scraped_at": "2026-12-02T21:56:54",
+    "url": "https://jobright.ai/jobs/info/6b10c567277b2b5c22f49b2a"
+  },
+  {
+    "id": "2e57e4b0bd901e50",
+    "company": "MIT Lincoln Laboratory",
+    "title": "Summer Research Program Intern 2027, Software Engineer (AI/ML) - Group 04-47",
+    "location": "Lexington, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-18",
+    "scraped_at": "2026-12-02T21:56:54",
+    "url": "https://jobright.ai/jobs/info/6b10bfe03cc7346fb0b29ac6"
+  },
+  {
+    "id": "96582132ff95e0e2",
+    "company": "RTX",
+    "title": "Engineering Intern Summer 2027 \u2013 Agile Software Development - Onsite",
+    "location": "East Hartford, CT",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-01",
+    "scraped_at": "2026-12-02T21:56:54",
+    "url": "https://jobright.ai/jobs/info/6b10bbd221c4a2a667e93c4d"
+  },
+  {
+    "id": "93dd69b7f2767bed",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineer Intern, Connected Systems",
+    "location": "Palo Alto, CA; Irvine, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 02",
+    "scraped_at": "2026-12-02T21:56:54",
+    "url": "https://go.vansh.nyc/1PM?s=y"
+  },
+  {
+    "id": "4e91baff64581912",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineering Intern - Connected Systems (May/June - December 2027)",
+    "location": "Irvine, CA; Palo Alto, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-02",
+    "scraped_at": "2026-12-02T21:56:54",
+    "url": "https://jobright.ai/jobs/info/6b10b85154b2ba99e32cc5fe"
+  },
+  {
+    "id": "3cae041048e536a6",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineering Intern - Vehicle Controls (May/June - December 2027)",
+    "location": "Irvine, CA; Palo Alto, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-02",
+    "scraped_at": "2026-12-02T21:56:54",
+    "url": "https://jobright.ai/jobs/info/6b10baa63cc7346fb0b294ba"
+  },
+  {
+    "id": "892fadbd7d36ac87",
+    "company": "Sierra Space",
+    "title": "2027 Summer Internship - IT (Infrastructure, Analytics, AI)",
+    "location": "Louisville, CO; Centennial, CO",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-02",
+    "scraped_at": "2026-12-02T21:56:54",
+    "url": "https://jobright.ai/jobs/info/6b10b33921c4a2a667e93839"
   }
 ]
