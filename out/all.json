@@ -92133,5 +92133,101 @@
     "posted": "Nov 13",
     "scraped_at": "2026-12-03T13:09:08",
     "url": "https://go.vansh.nyc/1QK?s=y"
+  },
+  {
+    "id": "a0a28f8080e36feb",
+    "company": "CliquePrize - Local Giveaway Marketing for Small Businesses",
+    "title": "Backend API Engineer Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-03T16:19:15",
+    "url": "https://jobright.ai/jobs/info/6b11c94b1ea92104b5f859a9"
+  },
+  {
+    "id": "0e02ed14abeadc05",
+    "company": "HP Inc.",
+    "title": "Software and Engineering Intern, Imaging and Print",
+    "location": "Corvallis, OR",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Nov 12",
+    "scraped_at": "2026-12-03T16:19:15",
+    "url": "https://go.vansh.nyc/1RJ?s=y"
+  },
+  {
+    "id": "6f76eee6e2464d36",
+    "company": "Illinois Housing Development Authority",
+    "title": "Software Engineer Intern",
+    "location": "Chicago, IL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-03T16:19:15",
+    "url": "https://jobright.ai/jobs/info/6b11d081cb4e76ecee63b0ac"
+  },
+  {
+    "id": "5403706e8e5c0a68",
+    "company": "Intact Insurance U.S.",
+    "title": "Software Developer Intern - Dewar (Hybrid)",
+    "location": "Quincy, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-03T16:19:15",
+    "url": "https://jobright.ai/jobs/info/6b11c5fbffcc4a68edc52451"
+  },
+  {
+    "id": "0f898dff43b0eeeb",
+    "company": "Jabil",
+    "title": "Software Engineer Intern (Power Electronics)",
+    "location": "St. Petersburg, FL; Tampa, FL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-02",
+    "scraped_at": "2026-12-03T16:19:15",
+    "url": "https://jobright.ai/jobs/info/6b11daf516fb26a9adf2cf95"
+  },
+  {
+    "id": "f9a6dc84e8e51104",
+    "company": "Mill",
+    "title": "Data Infrastructure Intern, Spring 2027",
+    "location": "San Bruno, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-03T16:19:15",
+    "url": "https://jobright.ai/jobs/info/6b11b9c33e3468f6f3dba87e"
+  },
+  {
+    "id": "0038ebcdd95e5f0c",
+    "company": "Sonatype",
+    "title": "Software Engineer Intern - 2027 Summer",
+    "location": "Atlanta, GA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-03T16:19:15",
+    "url": "https://jobright.ai/jobs/info/6b11c17d1ea92104b5f85548"
+  },
+  {
+    "id": "5eb5e2fde78cb011",
+    "company": "The Andersons, Inc.",
+    "title": "Infrastructure Intern - Information Services (Summer 2027)",
+    "location": "Maumee, OH",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-02",
+    "scraped_at": "2026-12-03T16:19:15",
+    "url": "https://jobright.ai/jobs/info/6b11ccfbffcc4a68edc52a8e"
   }
 ]
