@@ -92409,5 +92409,53 @@
     "posted": "2026-12-03",
     "scraped_at": "2026-12-03T22:14:28",
     "url": "https://jobright.ai/jobs/info/6b11f471085aa0770a9314ef"
+  },
+  {
+    "id": "ad4ae276b9a10614",
+    "company": "Amazon",
+    "title": "Software Engineering Intern",
+    "location": "US, CA, San Francisco",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-04T01:46:08",
+    "url": "https://www.amazon.jobs/en/jobs/10619681/software-engineering-intern"
+  },
+  {
+    "id": "6cb84b859176cd9a",
+    "company": "CARIAD, Inc.",
+    "title": "Contract - Intern Engineer, I VLA Triage & Infrastructure Optimization / \u200bNo Relocation Assistance,",
+    "location": "Mountain View, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-04T01:46:08",
+    "url": "https://jobright.ai/jobs/info/6b124c4a16fb26a9adf3057a"
+  },
+  {
+    "id": "d895ed4ef86a94b6",
+    "company": "KBR, Inc.",
+    "title": "Defense & Intel (D&I) - Software Engineering Internship",
+    "location": "Chantilly, VA; Ann Arbor, MI; Lexington, MA; Kihei, HI; Beavercreek, OH; Lexington Park, MD; King of Prussia, PA; Colorado Springs, CO; Huntsville, AL; El Segundo, CA; Orlando, FL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-04",
+    "scraped_at": "2026-12-04T01:46:08",
+    "url": "https://jobright.ai/jobs/info/6b122d04ceef8eadd2d736e9"
+  },
+  {
+    "id": "1be54ca0a7f1d804",
+    "company": "Northrop Grumman",
+    "title": "2027 Software Engineering Intern - Chandler AZ",
+    "location": "Chandler, AZ",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-04T01:46:08",
+    "url": "https://jobright.ai/jobs/info/6b125458ceef8eadd2d74107"
   }
 ]
