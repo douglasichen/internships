@@ -92517,5 +92517,77 @@
     "posted": "",
     "scraped_at": "2026-12-04T09:41:24",
     "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/305814"
+  },
+  {
+    "id": "79241eb84dc7a953",
+    "company": "SambaNova",
+    "title": "Cloud Platform Engineer Intern (India)",
+    "location": "Bengaluru, Karnataka, India",
+    "is_2027": true,
+    "priority": 3,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-04T13:15:11",
+    "url": "https://sambanova.ai/sambanova-available-positions/?gh_jid=6271382004"
+  },
+  {
+    "id": "6d76c97e92bb646a",
+    "company": "Advanced Energy",
+    "title": "Intern - Firmware Engineer - Spring 2027 Job Details | Advanced Energy Industries, Inc",
+    "location": "Fort Collins, CO; Minnesota, United States; Massachusetts, United States; California, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-04",
+    "scraped_at": "2026-12-04T13:15:11",
+    "url": "https://jobright.ai/jobs/info/6b12f342593d8542eff528d3"
+  },
+  {
+    "id": "c51635c9d969bb54",
+    "company": "Cadence",
+    "title": "Physical Security Engineer - internship",
+    "location": "CESSON SEVIGNE 01",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-04T13:15:11",
+    "url": "https://cadence.wd1.myworkdayjobs.com/External_Careers/job/CESSON-SEVIGNE-01/Physical-Security-Engineer---internship_R57298"
+  },
+  {
+    "id": "d1b6208860d6644b",
+    "company": "I 3 Corps",
+    "title": "Software Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+    "location": "Huntsville, AL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 03",
+    "scraped_at": "2026-12-04T13:15:11",
+    "url": "https://go.vansh.nyc/1Sg?s=y"
+  },
+  {
+    "id": "99120671cfbcb33c",
+    "company": "Marketeq Digital Solutions",
+    "title": "Software Quality Assurance Internship ( U.S.A Only )",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-04",
+    "scraped_at": "2026-12-04T13:15:11",
+    "url": "https://jobright.ai/jobs/info/6b13003564a918e3999f741c"
+  },
+  {
+    "id": "d20c161f3fd830d3",
+    "company": "Oracle",
+    "title": "Intern Software Engineer",
+    "location": "ZAPOPAN, JALISCO, Mexico",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-04T13:15:11",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/352861"
   }
 ]
