@@ -92457,5 +92457,53 @@
     "posted": "2026-12-03",
     "scraped_at": "2026-12-04T01:46:08",
     "url": "https://jobright.ai/jobs/info/6b125458ceef8eadd2d74107"
+  },
+  {
+    "id": "1bf0533e84a38fe1",
+    "company": "American Industrial Transport - AITX",
+    "title": "IT - Software Development & QA Internship",
+    "location": "Saint Charles, MO",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-04T04:57:10",
+    "url": "https://jobright.ai/jobs/info/6b126a2fcb4e76ecee63f9f9"
+  },
+  {
+    "id": "2307d28032f49182",
+    "company": "Invitation Homes",
+    "title": "Software Engineering Intern",
+    "location": "Dallas, TX",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 03",
+    "scraped_at": "2026-12-04T04:57:10",
+    "url": "https://go.vansh.nyc/1Sb?s=y"
+  },
+  {
+    "id": "1865abd5f989071b",
+    "company": "Penn State University",
+    "title": "Embedded Systems and Hardware Co-Op",
+    "location": "Warminster, PA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-09-14",
+    "scraped_at": "2026-12-04T04:57:10",
+    "url": "https://jobright.ai/jobs/info/6b127e4016fb26a9adf31598"
+  },
+  {
+    "id": "2c9f821741344288",
+    "company": "Sertis",
+    "title": "Software Engineer Intern",
+    "location": "Bangkok, Thailand",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-03",
+    "scraped_at": "2026-12-04T04:57:10",
+    "url": "https://startup.jobs/software-engineer-intern-sertis-10954512"
   }
 ]
