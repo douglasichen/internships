@@ -92997,5 +92997,41 @@
     "posted": "2026-12-04",
     "scraped_at": "2026-12-04T19:21:24",
     "url": "https://jobright.ai/jobs/info/6b13410d1d0a5ca530b4234a"
+  },
+  {
+    "id": "1c1c371ad7bb8a79",
+    "company": "Air Combat Effectiveness Consulting Group",
+    "title": "AI Application Developer Intern",
+    "location": "Manchester, NH",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 03",
+    "scraped_at": "2026-12-04T22:17:30",
+    "url": "https://go.vansh.nyc/1T5?s=y"
+  },
+  {
+    "id": "f886383536a7a925",
+    "company": "Starfish Space",
+    "title": "Software Engineer Intern",
+    "location": "Tukwila, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 04",
+    "scraped_at": "2026-12-04T22:17:30",
+    "url": "https://go.vansh.nyc/1T4?s=y"
+  },
+  {
+    "id": "bc8dd8b3df85f42a",
+    "company": "Tesla",
+    "title": "Internship, Software Engineer, Robotaxi (Summer 2027)",
+    "location": "Austin, TX",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-04",
+    "scraped_at": "2026-12-04T22:17:30",
+    "url": "https://jobright.ai/jobs/info/6b135be5b9c61e97cf3cf98f"
   }
 ]
