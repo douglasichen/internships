@@ -93033,5 +93033,29 @@
     "posted": "2026-12-04",
     "scraped_at": "2026-12-04T22:17:30",
     "url": "https://jobright.ai/jobs/info/6b135be5b9c61e97cf3cf98f"
+  },
+  {
+    "id": "5272438eff1ffb94",
+    "company": "Lam Research",
+    "title": "2027 Summer - Computational Software Engineering Intern - PhD",
+    "location": "Waltham, MA, US",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-05T01:17:54",
+    "url": "https://lamresearch.eightfold.ai/careers/job/1099557272232"
+  },
+  {
+    "id": "5b671d3c00e4e763",
+    "company": "TerraPower",
+    "title": "Digital Twin Developer Intern",
+    "location": "Bellevue, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-04",
+    "scraped_at": "2026-12-05T01:17:54",
+    "url": "https://jobright.ai/jobs/info/6b139f88b9c61e97cf3d09a4"
   }
 ]
