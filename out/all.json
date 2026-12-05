@@ -93081,5 +93081,29 @@
     "posted": "2026-11-09",
     "scraped_at": "2026-12-05T05:51:11",
     "url": "https://jobright.ai/jobs/info/6b13d56419a2251d9057e8e7"
+  },
+  {
+    "id": "16a65f5374446c25",
+    "company": "Seven Research",
+    "title": "Machine Learning Engineer - Summer Intern",
+    "location": "New York, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-05",
+    "scraped_at": "2026-12-05T09:36:50",
+    "url": "https://jobright.ai/jobs/info/6b13edbd05340fd786c51e83"
+  },
+  {
+    "id": "fc92fc7990ae7eae",
+    "company": "Seven Research",
+    "title": "Machine Learning Engineer Intern",
+    "location": "New York, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 05",
+    "scraped_at": "2026-12-05T09:36:50",
+    "url": "https://go.vansh.nyc/1Tc?s=y"
   }
 ]
