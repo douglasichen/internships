@@ -93057,5 +93057,29 @@
     "posted": "2026-12-04",
     "scraped_at": "2026-12-05T01:17:54",
     "url": "https://jobright.ai/jobs/info/6b139f88b9c61e97cf3d09a4"
+  },
+  {
+    "id": "406022433235a042",
+    "company": "Siemens",
+    "title": "Scientific ML for Fluid Dynamics Simulations Internship",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-04",
+    "scraped_at": "2026-12-05T05:51:11",
+    "url": "https://jobright.ai/jobs/info/6b13b38319a2251d9057e23d"
+  },
+  {
+    "id": "fce216af3b558707",
+    "company": "Toyota Research Institute",
+    "title": "Automated Driving Advanced Development Intern, ML Research",
+    "location": "Los Altos, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-09",
+    "scraped_at": "2026-12-05T05:51:11",
+    "url": "https://jobright.ai/jobs/info/6b13d56419a2251d9057e8e7"
   }
 ]
