@@ -93369,5 +93369,41 @@
     "posted": "2026-12-06",
     "scraped_at": "2026-12-07T02:57:43",
     "url": "https://jobright.ai/jobs/info/6b1639951b008128d0cd036c"
+  },
+  {
+    "id": "ac6a7eba39ed1143",
+    "company": "BMW Group",
+    "title": "IT Infrastructure Engineer Co-Op (Summer 2027)",
+    "location": "Greenville, SC",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-07",
+    "scraped_at": "2026-12-07T09:51:39",
+    "url": "https://jobright.ai/jobs/info/6b16979e9f42096f7bd8dffb"
+  },
+  {
+    "id": "b152d06fe3b1673f",
+    "company": "BMW Group",
+    "title": "Software Engineering Co-op (Summer 2027)",
+    "location": "Spartanburg, SC",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-07",
+    "scraped_at": "2026-12-07T09:51:39",
+    "url": "https://jobright.ai/jobs/info/6b169798762b442799611aa8"
+  },
+  {
+    "id": "303e6fd09332dc82",
+    "company": "Ericsson",
+    "title": "Data Scientist Intern- AI/ML & GenAI",
+    "location": "Budapest,Budapest,Hungary",
+    "is_2027": true,
+    "priority": 3,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-07T09:51:39",
+    "url": "https://jobs.ericsson.com/careers/job/563121777722908"
   }
 ]
