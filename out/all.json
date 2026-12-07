@@ -93297,5 +93297,41 @@
     "posted": "2d",
     "scraped_at": "2026-12-06T18:14:55",
     "url": "https://trekbikes.wd1.myworkdayjobs.com/en-US/trek/job/Waterloo-Wisconsin/Software-Delivery-Intern_Trek116085"
+  },
+  {
+    "id": "b538fd760ebfaade",
+    "company": "Amazon",
+    "title": "Software Development Engineer Intern - 2027, Shenzhen",
+    "location": "CN, 44, Shenzhen",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-06T22:41:58",
+    "url": "https://www.amazon.jobs/en/jobs/10621716/software-development-engineer-intern-2027-shenzhen"
+  },
+  {
+    "id": "1644e20564cc5d3c",
+    "company": "Game Companies",
+    "title": "Machine Learning Intern",
+    "location": "Buffalo\u2013Niagara Falls Area, United States; California, United States; New York, NY; Washington, DC",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-15",
+    "scraped_at": "2026-12-06T22:41:58",
+    "url": "https://jobright.ai/jobs/info/6b161f451b008128d0ccfe23"
+  },
+  {
+    "id": "a0c24ee4dbc64449",
+    "company": "Windpop, LLC",
+    "title": "Software Dev Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-06",
+    "scraped_at": "2026-12-06T22:41:58",
+    "url": "https://jobright.ai/jobs/info/6b162809762b44279961017e"
   }
 ]
