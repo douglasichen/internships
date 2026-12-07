@@ -93333,5 +93333,41 @@
     "posted": "2026-12-06",
     "scraped_at": "2026-12-06T22:41:58",
     "url": "https://jobright.ai/jobs/info/6b162809762b44279961017e"
+  },
+  {
+    "id": "bbdb26a17dbfda89",
+    "company": "Black Diamond Group",
+    "title": "Software Engineer Intern",
+    "location": "Calgary, Canada",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 05",
+    "scraped_at": "2026-12-07T02:57:43",
+    "url": "https://go.vansh.nyc/1TN?s=y"
+  },
+  {
+    "id": "ba97efd10ffc6ebb",
+    "company": "Medical Tourism Corporation",
+    "title": "WordPress Developer Internship",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-07",
+    "scraped_at": "2026-12-07T02:57:43",
+    "url": "https://jobright.ai/jobs/info/6b16699e9f42096f7bd8d83d"
+  },
+  {
+    "id": "ae92a06f6e3a4602",
+    "company": "RTX",
+    "title": "Engine Diagnostics Analytics and Data Engineer \u2013 Intern Summer 2027 - Onsite/Remote",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-06",
+    "scraped_at": "2026-12-07T02:57:43",
+    "url": "https://jobright.ai/jobs/info/6b1639951b008128d0cd036c"
   }
 ]
