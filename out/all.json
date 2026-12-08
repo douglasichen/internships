@@ -94017,5 +94017,77 @@
     "posted": "Dec 06",
     "scraped_at": "2026-12-07T23:39:38",
     "url": "https://go.vansh.nyc/1Uv?s=y"
+  },
+  {
+    "id": "89f766a7cf9fc87b",
+    "company": "Intel",
+    "title": "AI Software Engineer Intern",
+    "location": "PRC, Shanghai",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-08T03:51:44",
+    "url": "https://intel.wd1.myworkdayjobs.com/External/job/PRC-Shanghai/AI-Software-Engineer-Intern_JR0289837"
+  },
+  {
+    "id": "5704ee37aff7aae9",
+    "company": "American Industrial Transport - AITX",
+    "title": "Technology - Software Development & QA Internship",
+    "location": "Saint Charles, MO",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-04",
+    "scraped_at": "2026-12-08T03:51:44",
+    "url": "https://jobright.ai/jobs/info/6b17a802d3076a5cf9a9d8a7"
+  },
+  {
+    "id": "592a8b7c13856db4",
+    "company": "Qualcomm",
+    "title": "2027 Intern(3 months)-Software & Multimedia Systems Intern",
+    "location": "Guangdong, China",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-08T03:51:44",
+    "url": "https://app.eightfold.ai/careers/job/446722529598"
+  },
+  {
+    "id": "6fcef16be682bd7e",
+    "company": "Samsung Semiconductor",
+    "title": "Generative AI Software Engineer Intern",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 07",
+    "scraped_at": "2026-12-08T03:51:44",
+    "url": "https://go.vansh.nyc/1UO?s=y"
+  },
+  {
+    "id": "36e41621c4c41b82",
+    "company": "Samsung Semiconductor",
+    "title": "Intern, Generative AI Software Engineer",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-07",
+    "scraped_at": "2026-12-08T03:51:44",
+    "url": "https://jobright.ai/jobs/info/6b17998ede7588c096cb388b"
+  },
+  {
+    "id": "7a06e49d695a58b9",
+    "company": "Tencent",
+    "title": "Game Backend Development Intern",
+    "location": "New Zealand-Auckland",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-08T03:51:44",
+    "url": "https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/New-Zealand-Auckland/Game-Backend-Development-Intern_R106470-1"
   }
 ]
