@@ -94689,5 +94689,89 @@
     "posted": "2026-12-07",
     "scraped_at": "2026-12-09T11:18:15",
     "url": "https://startup.jobs/software-engineer-robot-platform-software-internship-woven-by-toyota-10989478"
+  },
+  {
+    "id": "9602c1a6a37f2796",
+    "company": "Alphabet (Waymo)",
+    "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+    "location": "Mountain View, California, United States",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-09T15:24:00",
+    "url": "https://careers.withwaymo.com/jobs?gh_jid=8465430"
+  },
+  {
+    "id": "9dd720dd67d9908c",
+    "company": "Amazon",
+    "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
+    "location": "CA, ON, Toronto",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-09T15:24:00",
+    "url": "https://www.amazon.jobs/en/jobs/10538066/ml-systems-software-development-engineer-intern-annapurna-labs-2027"
+  },
+  {
+    "id": "d89ad3402c860c88",
+    "company": "Hypercubic",
+    "title": "Founding Software Engineer (Backend) - Intern",
+    "location": "San Francisco",
+    "is_2027": true,
+    "priority": 3,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-09T15:24:00",
+    "url": "https://jobs.ashbyhq.com/hypercubic/3eccd189-8e95-4279-abf5-b790534fca2f"
+  },
+  {
+    "id": "e89f479996af9140",
+    "company": "Gd Ais",
+    "title": "Software Engineer Intern, Crypto and Cross Domain Solutions \ud83c\uddfa\ud83c\uddf8",
+    "location": "Scottsdale, AZ",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 08",
+    "scraped_at": "2026-12-09T15:24:00",
+    "url": "https://go.vansh.nyc/1W3?s=y"
+  },
+  {
+    "id": "af62cf38b94b8690",
+    "company": "Lanteris Space",
+    "title": "Flight Software Engineering Intern",
+    "location": "Palo Alto, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 09",
+    "scraped_at": "2026-12-09T15:24:00",
+    "url": "https://go.vansh.nyc/1Wb?s=y"
+  },
+  {
+    "id": "09287f4ed72ae1a1",
+    "company": "Lanteris Space",
+    "title": "Flight Software Intern, Integrated Computer Unit (ICU)",
+    "location": "Palo Alto, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 09",
+    "scraped_at": "2026-12-09T15:24:00",
+    "url": "https://go.vansh.nyc/1Wa?s=y"
+  },
+  {
+    "id": "04e8e873708dce69",
+    "company": "Waymo",
+    "title": "Infrastructure Software Engineer Intern, Simulation",
+    "location": "Mountain View, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "github_readme",
+    "posted": "Dec 09",
+    "scraped_at": "2026-12-09T15:24:00",
+    "url": "https://go.vansh.nyc/1W7?s=y"
   }
 ]
