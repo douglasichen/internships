@@ -94773,5 +94773,53 @@
     "posted": "Dec 09",
     "scraped_at": "2026-12-09T15:24:00",
     "url": "https://go.vansh.nyc/1W7?s=y"
+  },
+  {
+    "id": "69a8320aaa8c3dc6",
+    "company": "Amazon",
+    "title": "Robotics Software Development Engineer Intern",
+    "location": "Toronto, Canada",
+    "is_2027": true,
+    "priority": 1,
+    "source": "github_readme",
+    "posted": "Dec 09",
+    "scraped_at": "2026-12-09T18:04:21",
+    "url": "https://go.vansh.nyc/1Ws?s=y"
+  },
+  {
+    "id": "efc761a434a3abae",
+    "company": "M.C. Dean",
+    "title": "Software Engineer Intern",
+    "location": "Tysons, VA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 09",
+    "scraped_at": "2026-12-09T18:04:21",
+    "url": "https://go.vansh.nyc/1Wr?s=y"
+  },
+  {
+    "id": "ca5ce96e98a6b214",
+    "company": "Octaura",
+    "title": "Intern, Software Engineering",
+    "location": "New York, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2025-03-04",
+    "scraped_at": "2026-12-09T18:04:21",
+    "url": "https://startup.jobs/intern-software-engineering-octaura-8125844"
+  },
+  {
+    "id": "98d02bd579458816",
+    "company": "nLIGHT",
+    "title": "Software Engineer Intern",
+    "location": "Camas, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 09",
+    "scraped_at": "2026-12-09T18:04:21",
+    "url": "https://go.vansh.nyc/1Wl?s=y"
   }
 ]
