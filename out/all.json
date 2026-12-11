@@ -95949,5 +95949,77 @@
     "posted": "2026-12-09",
     "scraped_at": "2026-12-10T19:22:36",
     "url": "https://jobright.ai/jobs/info/6b1b356b8bc4b81ca059fe32"
+  },
+  {
+    "id": "968c2c7bd51bb370",
+    "company": "Micron",
+    "title": "Intern - NAND Product Engineering - Probe AI/ML",
+    "location": "Fab 10N/X, Singapore",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-10T22:05:33",
+    "url": "https://micron.wd1.myworkdayjobs.com/External/job/Fab-10NX-Singapore/Intern---NAND-Product-Engineering---Probe-AI-ML_JR118401"
+  },
+  {
+    "id": "3ed6cab54081b79f",
+    "company": "Sea Limited",
+    "title": "Backend Engineer Intern, Marketplace Promotion (Spring 2027)",
+    "location": "",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-10T22:05:33",
+    "url": "https://career.sea.com/jobs/138606"
+  },
+  {
+    "id": "ae3f50235ee46511",
+    "company": "Anderon",
+    "title": "Quantum Foundry Software Engineer Intern 2027",
+    "location": "Albany, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-10",
+    "scraped_at": "2026-12-10T22:05:33",
+    "url": "https://jobright.ai/jobs/info/6b1b598a8a4d453428b01a71"
+  },
+  {
+    "id": "f543d82e7a6dfdf7",
+    "company": "Kenworth Truck Co.",
+    "title": "Summer Internship 2027 - Vehicle Software and Diagnostics Engineer",
+    "location": "Mount Vernon, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-09",
+    "scraped_at": "2026-12-10T22:05:33",
+    "url": "https://jobright.ai/jobs/info/6b1b476ac431073053255bee"
+  },
+  {
+    "id": "764233017f03da3b",
+    "company": "Planet",
+    "title": "Intern, Software Engineer - Enterprise AI",
+    "location": "San Francisco, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-10",
+    "scraped_at": "2026-12-10T22:05:33",
+    "url": "https://jobright.ai/jobs/info/6b1b50411cfd1407e7fe2367"
+  },
+  {
+    "id": "f767088269a0ec80",
+    "company": "Synopsys Inc",
+    "title": "Summer 2027: R&D Software Engineering (GPU) Internship",
+    "location": "Sunnyvale, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-09",
+    "scraped_at": "2026-12-10T22:05:33",
+    "url": "https://jobright.ai/jobs/info/6b1b62348bc4b81ca05a0c09"
   }
 ]
