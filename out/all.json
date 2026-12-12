@@ -97089,5 +97089,29 @@
     "posted": "",
     "scraped_at": "2026-12-12T07:18:53",
     "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"
+  },
+  {
+    "id": "463fc53aadf1878a",
+    "company": "KAMP Live Studio | TikTok Shop Partner",
+    "title": "Software & AI Intern (Part-Time, Hybrid, Spring 2027)",
+    "location": "New York, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-12",
+    "scraped_at": "2026-12-12T10:44:20",
+    "url": "https://jobright.ai/jobs/info/6b1d59b44818b9566e31bdc9"
+  },
+  {
+    "id": "e57f3eebda830b22",
+    "company": "StructaLink Group",
+    "title": "Firmware and Software Test Intern",
+    "location": "Mequon, WI",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-12",
+    "scraped_at": "2026-12-12T10:44:20",
+    "url": "https://jobright.ai/jobs/info/6b1d4bb249b4975ff6be0a21"
   }
 ]
