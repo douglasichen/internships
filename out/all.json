@@ -97053,5 +97053,41 @@
     "posted": "",
     "scraped_at": "2026-12-12T01:32:49",
     "url": "https://jobs.sw.siemens.com/strategic-student-program-software-development-intern-summer-2027-eda/strategic-student-program-software-development-intern-summer-2027-eda/600D40AE68E34DE4859BE459C8A2CD0F/job/"
+  },
+  {
+    "id": "c7137377464c0a50",
+    "company": "NirApad9",
+    "title": "Front End Developer \\- Internship",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-11",
+    "scraped_at": "2026-12-12T07:18:53",
+    "url": "https://jobright.ai/jobs/info/6a51252402522b5b722e7f0c"
+  },
+  {
+    "id": "4ffc1b4fad28a6d5",
+    "company": "Oracle",
+    "title": "Intern Conversion - Application Software Engineer",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-12T07:18:53",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353769"
+  },
+  {
+    "id": "4b861766dc6e4abe",
+    "company": "Oracle",
+    "title": "Intern Conversion - Platform Software Engineer",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-12T07:18:53",
+    "url": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_45001/job/353768"
   }
 ]
