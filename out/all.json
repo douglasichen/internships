@@ -97113,5 +97113,17 @@
     "posted": "2026-12-12",
     "scraped_at": "2026-12-12T10:44:20",
     "url": "https://jobright.ai/jobs/info/6b1d4bb249b4975ff6be0a21"
+  },
+  {
+    "id": "0017c77eb15ef8f7",
+    "company": "WGU",
+    "title": "Software Product Intern",
+    "location": "Salt Lake City, UT",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 10",
+    "scraped_at": "2026-12-12T15:31:17",
+    "url": "https://go.vansh.nyc/1YP?s=y"
   }
 ]
