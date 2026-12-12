@@ -97029,5 +97029,29 @@
     "posted": "2026-12-11",
     "scraped_at": "2026-12-11T20:54:36",
     "url": "https://jobright.ai/jobs/info/6b1c8409be37db81c2bc8810"
+  },
+  {
+    "id": "655171fd750b73db",
+    "company": "Capgemini Engineering",
+    "title": "Software Developer Intern",
+    "location": "Massachusetts, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-10",
+    "scraped_at": "2026-12-12T01:32:49",
+    "url": "https://jobright.ai/jobs/info/6b1cb0d6959ce4f699bfc55a"
+  },
+  {
+    "id": "325337dbceaad781",
+    "company": "Siemens EDA",
+    "title": "Strategic Student Program: Software Development Intern (Summer 2027, EDA)",
+    "location": "Burlington, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-12T01:32:49",
+    "url": "https://jobs.sw.siemens.com/strategic-student-program-software-development-intern-summer-2027-eda/strategic-student-program-software-development-intern-summer-2027-eda/600D40AE68E34DE4859BE459C8A2CD0F/job/"
   }
 ]
