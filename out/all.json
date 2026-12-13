@@ -97161,5 +97161,77 @@
     "posted": "Dec 11",
     "scraped_at": "2026-12-13T01:05:44",
     "url": "https://go.vansh.nyc/1YW?s=y"
+  },
+  {
+    "id": "cf323a45060bae68",
+    "company": "B. Braun Group",
+    "title": "Software Engineering Intern",
+    "location": "Allentown, PA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 10",
+    "scraped_at": "2026-12-13T15:01:46",
+    "url": "https://go.vansh.nyc/1Z5?s=y"
+  },
+  {
+    "id": "cda7f4b7160ae6ae",
+    "company": "Hyundai Motor Company",
+    "title": "ADAS Perception & ML Engineering Intern",
+    "location": "Superior Charter Township, MI",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 10",
+    "scraped_at": "2026-12-13T15:01:46",
+    "url": "https://go.vansh.nyc/1Z4?s=y"
+  },
+  {
+    "id": "da578e3a9596f8d5",
+    "company": "Paccar",
+    "title": "Vehicle Software and Diagnostics Engineer Intern",
+    "location": "Mount Vernon, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 09",
+    "scraped_at": "2026-12-13T15:01:46",
+    "url": "https://go.vansh.nyc/1Z3?s=y"
+  },
+  {
+    "id": "129e5dbc9ef92ad1",
+    "company": "Siemens",
+    "title": "Software & Quality Assurance Intern, EBS \ud83d\udec2",
+    "location": "Huntsville, AL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 10",
+    "scraped_at": "2026-12-13T15:01:46",
+    "url": "https://go.vansh.nyc/1Z7?s=y"
+  },
+  {
+    "id": "e4b0e052d18d8ddb",
+    "company": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern, Eda",
+    "location": "Burlington, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 13",
+    "scraped_at": "2026-12-13T15:01:46",
+    "url": "https://go.vansh.nyc/1Zk?s=y"
+  },
+  {
+    "id": "3d7c44edbb2763fd",
+    "company": "Siemens Digital Industries Software",
+    "title": "Strategic Student Program Software Development Intern, Lcs",
+    "location": "Troy, MI",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 13",
+    "scraped_at": "2026-12-13T15:01:46",
+    "url": "https://go.vansh.nyc/1Zi?s=y"
   }
 ]
