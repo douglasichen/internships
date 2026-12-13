@@ -97125,5 +97125,41 @@
     "posted": "Dec 10",
     "scraped_at": "2026-12-12T15:31:17",
     "url": "https://go.vansh.nyc/1YP?s=y"
+  },
+  {
+    "id": "a398ce8738311041",
+    "company": "B. Braun Medical Inc. (US)",
+    "title": "Bbraun PA Software Engineering Intern (Summer 2027 Internship Program)",
+    "location": "Allentown, PA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-10",
+    "scraped_at": "2026-12-13T01:05:44",
+    "url": "https://jobright.ai/jobs/info/6b1e0b9a49b4975ff6be161b"
+  },
+  {
+    "id": "c7465cf548a194a9",
+    "company": "GDIT",
+    "title": "Summer 2027 Artificial Intelligence / Software Developer Internship",
+    "location": "Sterling, VA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "2d",
+    "scraped_at": "2026-12-13T01:05:44",
+    "url": "https://gdit.wd5.myworkdayjobs.com/en-US/gdit_earlytalent/job/USA-VA-Sterling/Summer-2027-Artificial-Intelligence---Software-Developer-Internship_RQ233477-1"
+  },
+  {
+    "id": "34e228b5bd56248a",
+    "company": "Terranova",
+    "title": "Embedded Systems Engineer Intern",
+    "location": "Berkeley, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 11",
+    "scraped_at": "2026-12-13T01:05:44",
+    "url": "https://go.vansh.nyc/1YW?s=y"
   }
 ]
