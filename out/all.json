@@ -97257,5 +97257,17 @@
     "posted": "2026-12-07",
     "scraped_at": "2026-12-13T20:49:57",
     "url": "https://jobright.ai/jobs/info/6b1f401c90b92e4d0cd5b365"
+  },
+  {
+    "id": "686b3699d87dc6d3",
+    "company": "Invenergy",
+    "title": "Data Engineer Intern, Operations Engineering",
+    "location": "Chicago, IL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 13",
+    "scraped_at": "2026-12-14T02:59:11",
+    "url": "https://go.vansh.nyc/1Zy?s=y"
   }
 ]
