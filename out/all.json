@@ -97233,5 +97233,29 @@
     "posted": "Dec 13",
     "scraped_at": "2026-12-13T15:01:46",
     "url": "https://go.vansh.nyc/1Zi?s=y"
+  },
+  {
+    "id": "2b9f2a403242e6cf",
+    "company": "Sea Limited",
+    "title": "Backend Engineer Intern, Agent Harness (Spring 2027)",
+    "location": "",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-13T20:49:57",
+    "url": "https://career.sea.com/jobs/138632"
+  },
+  {
+    "id": "b9abdd0205d3938b",
+    "company": "L3Harris Technologies",
+    "title": "Intern, Software/Cloud Engineer Job Details | L3HHCM20",
+    "location": "Melbourne, FL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-07",
+    "scraped_at": "2026-12-13T20:49:57",
+    "url": "https://jobright.ai/jobs/info/6b1f401c90b92e4d0cd5b365"
   }
 ]
