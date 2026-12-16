@@ -98565,5 +98565,77 @@
     "posted": "Dec 14",
     "scraped_at": "2026-12-15T18:37:12",
     "url": "https://go.vansh.nyc/21X?s=y"
+  },
+  {
+    "id": "9e23707eb9606522",
+    "company": "Amazon",
+    "title": "2027 MBA Business Developer Summer Intern, Corporate Business Development (CorpBD)",
+    "location": "US, WA, Seattle",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-15T21:21:53",
+    "url": "https://www.amazon.jobs/en/jobs/10630537/2027-mba-business-developer-summer-intern-corporate-business-development-corpbd"
+  },
+  {
+    "id": "ec3776f32986a635",
+    "company": "CoBot",
+    "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 15",
+    "scraped_at": "2026-12-15T21:21:53",
+    "url": "https://go.vansh.nyc/226?s=y"
+  },
+  {
+    "id": "975694ac2d8f7c4d",
+    "company": "CoBot",
+    "title": "SWE Intern, Autonomy",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 15",
+    "scraped_at": "2026-12-15T21:21:53",
+    "url": "https://go.vansh.nyc/228?s=y"
+  },
+  {
+    "id": "ff2b6726cb0cfc81",
+    "company": "CoBot",
+    "title": "SWE Intern, Autonomy - Rising Senior",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 15",
+    "scraped_at": "2026-12-15T21:21:53",
+    "url": "https://go.vansh.nyc/227?s=y"
+  },
+  {
+    "id": "08be8eb2df6f7419",
+    "company": "Cobot",
+    "title": "SWE Intern, Agentic Robotics",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-15",
+    "scraped_at": "2026-12-15T21:21:53",
+    "url": "https://jobright.ai/jobs/info/6b21dcf93e9ec7da8310ee09"
+  },
+  {
+    "id": "9f9ec1d12334eb81",
+    "company": "NVIDIA",
+    "title": "Applied Physics ML Research Intern - Summer 2027",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-14",
+    "scraped_at": "2026-12-15T21:21:53",
+    "url": "https://jobright.ai/jobs/info/6b21daac7f1a1669054d3ccf"
   }
 ]
