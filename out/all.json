@@ -98805,5 +98805,17 @@
     "posted": "1d",
     "scraped_at": "2026-12-16T00:08:24",
     "url": "https://apply.workable.com/coldquanta/j/27D1E1EC6A/"
+  },
+  {
+    "id": "f2b366b03f0c51a9",
+    "company": "Meta",
+    "title": "Research Science Intern - Optimization and ML",
+    "location": "Redmond, WA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-16T07:21:10",
+    "url": "https://jobright.ai/jobs/info/6b227737714c4b0694cebf51"
   }
 ]
