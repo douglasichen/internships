@@ -98913,5 +98913,113 @@
     "posted": "Dec 16",
     "scraped_at": "2026-12-16T11:51:07",
     "url": "https://go.vansh.nyc/22F?s=y"
+  },
+  {
+    "id": "ab802bd9d27b21fb",
+    "company": "Anduril",
+    "title": "2027 Software Engineer Intern - Connected Warfare",
+    "location": "Washington, District of Columbia, United States",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://boards.greenhouse.io/andurilindustries/jobs/5275839007?gh_jid=5275839007"
+  },
+  {
+    "id": "3c5a0e04e670100e",
+    "company": "Collaborative Robotics",
+    "title": "SWE Intern - Agentic Robotics - Graduate",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "0d",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://jobs.ashbyhq.com/cobot/dccda7eb-ecb0-4b68-ad18-cc974c6904a5"
+  },
+  {
+    "id": "5ae52662f957cacc",
+    "company": "Collaborative Robotics",
+    "title": "SWE Intern - Agentic Robotics - Rising Senior Undergraduate",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "0d",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686"
+  },
+  {
+    "id": "82719235929a8eb7",
+    "company": "Collaborative Robotics",
+    "title": "SWE Intern - Autonomy",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "0d",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://jobs.ashbyhq.com/cobot/bd9e3402-4d7f-48ad-8ce8-febb81364b56"
+  },
+  {
+    "id": "84266b901c02eb7a",
+    "company": "Collaborative Robotics",
+    "title": "SWE Intern - Autonomy - Rising Senior",
+    "location": "Santa Clara, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "0d",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0"
+  },
+  {
+    "id": "f2fef8e7f270b532",
+    "company": "Nightwing",
+    "title": "Software Developer Intern/Coop",
+    "location": "Huntsville, AL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "0d",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://nwis.wd12.myworkdayjobs.com/en-US/nw/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348"
+  },
+  {
+    "id": "c67c5e300652813c",
+    "company": "Adimab",
+    "title": "Antibody Machine Learning Graduate Student Internship",
+    "location": "Mountain View, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-15",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://jobright.ai/jobs/info/6b22edc0a6f00505d4e644ac"
+  },
+  {
+    "id": "b5e9de802a9b00b8",
+    "company": "Superhuman",
+    "title": "Machine Learning Research Intern",
+    "location": "Toronto, Canada; New York, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 15",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://go.vansh.nyc/22L?s=y"
+  },
+  {
+    "id": "d5fb082c3df1e4d4",
+    "company": "TerraPower",
+    "title": "AI Developer Intern",
+    "location": "Bellevue, WA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 16",
+    "scraped_at": "2026-12-16T15:07:48",
+    "url": "https://go.vansh.nyc/22Y?s=y"
   }
 ]
