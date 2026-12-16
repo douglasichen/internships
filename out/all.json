@@ -98817,5 +98817,101 @@
     "posted": "2026-12-16",
     "scraped_at": "2026-12-16T07:21:10",
     "url": "https://jobright.ai/jobs/info/6b227737714c4b0694cebf51"
+  },
+  {
+    "id": "5b44e0ac274b6f39",
+    "company": "B. Braun Group",
+    "title": "Software Engineering Intern, Active Devices Pump",
+    "location": "Allentown, PA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 15",
+    "scraped_at": "2026-12-16T11:51:07",
+    "url": "https://go.vansh.nyc/22E?s=y"
+  },
+  {
+    "id": "9efe80611b814c88",
+    "company": "Barracuda",
+    "title": "Data Engineer Intern",
+    "location": "Campbell, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-09",
+    "scraped_at": "2026-12-16T11:51:07",
+    "url": "https://jobright.ai/jobs/info/6b22b720d650a1260a425e73"
+  },
+  {
+    "id": "152b67282f717fec",
+    "company": "CGI",
+    "title": "Software Developer Intern \u2013 AI Forward Team \u2013 Summer Internship Program",
+    "location": "New Brunswick, NJ",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-16T11:51:07",
+    "url": "https://jobright.ai/jobs/info/6b22bd96a6f00505d4e61823"
+  },
+  {
+    "id": "7343f1a2ec895fbc",
+    "company": "Mouser",
+    "title": "ERP Software Engineer Intern",
+    "location": "Mansfield, TX",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 15",
+    "scraped_at": "2026-12-16T11:51:07",
+    "url": "https://go.vansh.nyc/22A?s=y"
+  },
+  {
+    "id": "f8ee2ec90d1c99c2",
+    "company": "Nightwing",
+    "title": "Software Developer Co-op \ud83c\uddfa\ud83c\uddf8",
+    "location": "Huntsville, AL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 16",
+    "scraped_at": "2026-12-16T11:51:07",
+    "url": "https://go.vansh.nyc/22H?s=y"
+  },
+  {
+    "id": "c7817ab3bd8e2e08",
+    "company": "Nokia",
+    "title": "Bell Labs Machine Learning & AI Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-16T11:51:07",
+    "url": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42732"
+  },
+  {
+    "id": "bd355984b921f082",
+    "company": "Thermiq Systems",
+    "title": "Firmware and Software Test Intern",
+    "location": "Mequon, WI",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-16T11:51:07",
+    "url": "https://jobright.ai/jobs/info/6b22a3d7a6f00505d4e60b95"
+  },
+  {
+    "id": "ccc134e719757790",
+    "company": "TikTok",
+    "title": "Software Engineer Intern, Video-on-Demand Algorithm",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "github_readme",
+    "posted": "Dec 16",
+    "scraped_at": "2026-12-16T11:51:07",
+    "url": "https://go.vansh.nyc/22F?s=y"
   }
 ]
