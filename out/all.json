@@ -99333,5 +99333,41 @@
     "posted": "2026-12-16",
     "scraped_at": "2026-12-17T00:18:32",
     "url": "https://jobright.ai/jobs/info/6b236a75155d4348d2e291b9"
+  },
+  {
+    "id": "fdb51f9740315128",
+    "company": "AMD",
+    "title": "2027 Summer Intern - Firmware Engineer",
+    "location": "Taipei, Taiwan",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-17T03:15:02",
+    "url": "https://globalcampus-amd.icims.com/jobs/89609/login"
+  },
+  {
+    "id": "1e837254edfd5c9d",
+    "company": "Amazon",
+    "title": "2027 Software Dev Engineer Intern - Cairo, Egypt",
+    "location": "EG, Cairo",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-17T03:15:02",
+    "url": "https://www.amazon.jobs/en/jobs/10631742/2027-software-dev-engineer-intern-cairo-egypt"
+  },
+  {
+    "id": "aefa0c3fe2e1abfa",
+    "company": "Clario",
+    "title": "Software Engineer Intern",
+    "location": "Menlo Park, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 17",
+    "scraped_at": "2026-12-17T03:15:02",
+    "url": "https://go.vansh.nyc/23x?s=y"
   }
 ]
