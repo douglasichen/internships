@@ -99369,5 +99369,77 @@
     "posted": "Dec 17",
     "scraped_at": "2026-12-17T03:15:02",
     "url": "https://go.vansh.nyc/23x?s=y"
+  },
+  {
+    "id": "64e581087b1d8a0c",
+    "company": "Akamai",
+    "title": "Intern - Software Engineering Operations",
+    "location": "Spain",
+    "is_2027": true,
+    "priority": 3,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-17T07:23:42",
+    "url": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4892"
+  },
+  {
+    "id": "e7fd87002ee3b2fb",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Factory Software Integration Engineering Intern (April - September 2027)",
+    "location": "Berlin, Germany",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T07:23:42",
+    "url": "https://startup.jobs/factory-software-integration-engineering-intern-april-september-2027-rivian-and-volkswagen-group--11070962"
+  },
+  {
+    "id": "6beff9cfe562b322",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineering Intern \u2013 Build & Developer Infrastructure (April - September 2027)",
+    "location": "Berlin, Germany",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T07:23:42",
+    "url": "https://startup.jobs/software-engineering-intern-build-developer-infrastructure-april-september-2027-rivian-and-volkswagen-group--11070963"
+  },
+  {
+    "id": "41268b4920e7a962",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineering Intern \u2013 Connected Vehicle Platform (April - September 2027)",
+    "location": "Berlin, Germany",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T07:23:42",
+    "url": "https://startup.jobs/software-engineering-intern-connected-vehicle-platform-april-september-2027-rivian-and-volkswagen-group--11070964"
+  },
+  {
+    "id": "c48631aef69f097b",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Engineering Intern \u2013 Infotainment HMI Systems (April - September 2027)",
+    "location": "Berlin, Germany",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T07:23:42",
+    "url": "https://startup.jobs/software-engineering-intern-infotainment-hmi-systems-april-september-2027-rivian-and-volkswagen-group--11070965"
+  },
+  {
+    "id": "f203862ec1d1fc1d",
+    "company": "Rivian and Volkswagen Group Technologies",
+    "title": "Software Integration Engineering Intern (April 2027 - September 2027)",
+    "location": "Berlin, Germany",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T07:23:42",
+    "url": "https://startup.jobs/software-integration-engineering-intern-april-2027-september-2027-rivian-and-volkswagen-group--11070966"
   }
 ]
