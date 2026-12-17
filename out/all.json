@@ -99273,5 +99273,65 @@
     "posted": "2026-12-16",
     "scraped_at": "2026-12-16T21:13:47",
     "url": "https://startup.jobs/software-engineering-summer-internship-2027-helsinki-wolt-english-11066441"
+  },
+  {
+    "id": "20b752bcb70a8a74",
+    "company": "Qualcomm",
+    "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
+    "location": "Hod Hasharon, Haifa District, Israel",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-17T00:18:32",
+    "url": "https://app.eightfold.ai/careers/job/446722756792"
+  },
+  {
+    "id": "82637b8fd0aef2ef",
+    "company": "Tesla",
+    "title": "Internship, Industrial Security Engineer, Information Security (Summer 2027)",
+    "location": "Austin, TX",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T00:18:32",
+    "url": "https://jobright.ai/jobs/info/6b236413155d4348d2e28e81"
+  },
+  {
+    "id": "a99fe5fc3b6c3d6a",
+    "company": "Tesla",
+    "title": "Internship, Machine Learning Software Engineer, Information Security (Summer 2027)",
+    "location": "Bellevue, WA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T00:18:32",
+    "url": "https://jobright.ai/jobs/info/6b23624431da4e117d4beab3"
+  },
+  {
+    "id": "49441c8acd745cc4",
+    "company": "Tesla",
+    "title": "Internship, Software Engineer, Service Engineering Toolbox Team (Summer 2027)",
+    "location": "Palo Alto, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T00:18:32",
+    "url": "https://jobright.ai/jobs/info/6b236175d32cd76f641e2c17"
+  },
+  {
+    "id": "9b6144fecc28eeae",
+    "company": "Tesla",
+    "title": "Internship, System Validation Engineer, Vehicle Software (Summer 2027)",
+    "location": "Palo Alto, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-17T00:18:32",
+    "url": "https://jobright.ai/jobs/info/6b236a75155d4348d2e291b9"
   }
 ]
