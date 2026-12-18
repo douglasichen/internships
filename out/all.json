@@ -100065,5 +100065,77 @@
     "posted": "2026-11-30",
     "scraped_at": "2026-12-18T01:08:39",
     "url": "https://jobright.ai/jobs/info/6b0f31b431395938f8c3ed7c"
+  },
+  {
+    "id": "e655a0901f172c4f",
+    "company": "Corsair",
+    "title": "Jr. Front-End Developer Intern",
+    "location": "Milpitas, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 17",
+    "scraped_at": "2026-12-18T12:41:36",
+    "url": "https://go.vansh.nyc/24p?s=y"
+  },
+  {
+    "id": "8796350dec360f2c",
+    "company": "Corsair",
+    "title": "Site Reliability Engineering Intern",
+    "location": "Milpitas, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 17",
+    "scraped_at": "2026-12-18T12:41:36",
+    "url": "https://go.vansh.nyc/24s?s=y"
+  },
+  {
+    "id": "f7ce52658659c724",
+    "company": "Corsair",
+    "title": "Software Engineering Intern",
+    "location": "Milpitas, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 17",
+    "scraped_at": "2026-12-18T12:41:36",
+    "url": "https://go.vansh.nyc/24v?s=y"
+  },
+  {
+    "id": "5cc23c9cb2843ac2",
+    "company": "Corsair",
+    "title": "Software Engineering Intern, Web Platform",
+    "location": "Milpitas, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 17",
+    "scraped_at": "2026-12-18T12:41:36",
+    "url": "https://go.vansh.nyc/24u?s=y"
+  },
+  {
+    "id": "5a99d499342c305f",
+    "company": "Corsair",
+    "title": "Software Engineering Intern, eCommerce Platform",
+    "location": "Milpitas, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 17",
+    "scraped_at": "2026-12-18T12:41:36",
+    "url": "https://go.vansh.nyc/24t?s=y"
+  },
+  {
+    "id": "4779d2911acafe06",
+    "company": "Corsair",
+    "title": "Software Engineering: eCommerce Platform Intern",
+    "location": "Milpitas, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-18",
+    "scraped_at": "2026-12-18T12:41:36",
+    "url": "https://jobright.ai/jobs/info/6b24efa18adab3bec5606b8b"
   }
 ]
