@@ -99981,5 +99981,89 @@
     "posted": "2024-12-19",
     "scraped_at": "2026-12-17T21:15:23",
     "url": "https://startup.jobs/quantum-software-intern-control-software-planqc-gmbh-7971310"
+  },
+  {
+    "id": "ef89b7ae4a6d6e6f",
+    "company": "Drive DeVilbiss Healthcare",
+    "title": "Intern I - Software",
+    "location": "Somerset, PA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-18T01:08:39",
+    "url": "https://jobright.ai/jobs/info/6b248f39155d4348d2e2fb06"
+  },
+  {
+    "id": "aaadde14fe70970c",
+    "company": "Grab",
+    "title": "Intern [GIP] - Offensive Security Engineer",
+    "location": "Jakarta",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-18T01:08:39",
+    "url": "https://jobs.smartrecruiters.com/Grab/744000167800229"
+  },
+  {
+    "id": "328d678f0986af4e",
+    "company": "Motorola Solutions",
+    "title": "Android Platform Software Engineer Intern",
+    "location": "Schaumburg, IL; Plantation, FL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 16",
+    "scraped_at": "2026-12-18T01:08:39",
+    "url": "https://go.vansh.nyc/24d?s=y"
+  },
+  {
+    "id": "6478cc5c9562f69a",
+    "company": "Motorola Solutions",
+    "title": "Intern - Applications Engineer I - Software (Spring 2027)",
+    "location": "Los Angeles, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-17",
+    "scraped_at": "2026-12-18T01:08:39",
+    "url": "https://jobright.ai/jobs/info/6b24bc2bdd3113ef3f1a8787"
+  },
+  {
+    "id": "731cf69a1d61d288",
+    "company": "Northrop Grumman",
+    "title": "2027 S/W Embedded Engineering Intern \u2013 Buffalo NY",
+    "location": "Buffalo, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-17",
+    "scraped_at": "2026-12-18T01:08:39",
+    "url": "https://jobright.ai/jobs/info/6b2493bb4f423626a864feff"
+  },
+  {
+    "id": "40c76a3cfe731109",
+    "company": "Rocket Money",
+    "title": "Marketing Application Developer Intern - Summer 2027",
+    "location": "Detroit, MI",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-16",
+    "scraped_at": "2026-12-18T01:08:39",
+    "url": "https://jobright.ai/jobs/info/6b2494c5d32cd76f641e9818"
+  },
+  {
+    "id": "a6afa3b77d9bf67d",
+    "company": "Yazaki North America",
+    "title": "Intern, Software Engineer, EI Software Job Details | Yazaki International Corporation",
+    "location": "Canton, MI",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-30",
+    "scraped_at": "2026-12-18T01:08:39",
+    "url": "https://jobright.ai/jobs/info/6b0f31b431395938f8c3ed7c"
   }
 ]
