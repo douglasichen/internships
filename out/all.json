@@ -100773,5 +100773,77 @@
     "posted": "Dec 17",
     "scraped_at": "2026-12-19T00:10:17",
     "url": "https://go.vansh.nyc/25r?s=y"
+  },
+  {
+    "id": "fa2fd513059c9b36",
+    "company": "Apex Technology",
+    "title": "Software Engineering - FPGA Internship - Summer 2027",
+    "location": "Los Angeles, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "0d",
+    "scraped_at": "2026-12-19T15:58:49",
+    "url": "https://jobs.ashbyhq.com/apex-technology-inc/67d59485-3586-43cf-9889-65e0b7615064"
+  },
+  {
+    "id": "332c3883ed3412bc",
+    "company": "Applied Visions & Software Design Solutions",
+    "title": "Embedded Systems Engineering Intern \ud83c\uddfa\ud83c\uddf8",
+    "location": "Pittsburgh, PA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 17",
+    "scraped_at": "2026-12-19T15:58:49",
+    "url": "https://go.vansh.nyc/25U?s=y"
+  },
+  {
+    "id": "3796374b547f7c6d",
+    "company": "ByteDance",
+    "title": "Site Reliability Engineer - Intern (Data-Video and Edge-Global Engineering) - 2027 Start",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-19",
+    "scraped_at": "2026-12-19T15:58:49",
+    "url": "https://jobright.ai/jobs/info/6b14068705340fd786c521e5"
+  },
+  {
+    "id": "aeabec749e54a1af",
+    "company": "Disney",
+    "title": "Site Reliability Engineering Intern",
+    "location": "Orlando, FL",
+    "is_2027": true,
+    "priority": 2,
+    "source": "github_readme",
+    "posted": "Dec 18",
+    "scraped_at": "2026-12-19T15:58:49",
+    "url": "https://go.vansh.nyc/25T?s=y"
+  },
+  {
+    "id": "98d8209b7fdb2bad",
+    "company": "SetPoint Medical",
+    "title": "Software/Firmware Engineering Internship/Co-Op",
+    "location": "Santa Clarita, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-19",
+    "scraped_at": "2026-12-19T15:58:49",
+    "url": "https://jobright.ai/jobs/info/6b26d3ef8c05d77f4126a699"
+  },
+  {
+    "id": "73469d52151ac028",
+    "company": "Uber for Business",
+    "title": "Software Engineering Intern (PhD)",
+    "location": "San Francisco, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-18",
+    "scraped_at": "2026-12-19T15:58:49",
+    "url": "https://jobright.ai/jobs/info/6b25e9656b78cb63837089a0"
   }
 ]
