@@ -100689,5 +100689,89 @@
     "posted": "2026-12-17",
     "scraped_at": "2026-12-18T17:25:55",
     "url": "https://jobright.ai/jobs/info/6b255b446b78cb63837044e8"
+  },
+  {
+    "id": "29aca49abc25f5ed",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern",
+    "location": "San Diego, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "github_readme",
+    "posted": "Dec 18",
+    "scraped_at": "2026-12-19T00:10:17",
+    "url": "https://go.vansh.nyc/25v?s=y"
+  },
+  {
+    "id": "1f119eb79fb62cc2",
+    "company": "Amazon",
+    "title": "Junior Software Development Engineer Intern, Junior Developer Program",
+    "location": "Vancouver, Canada",
+    "is_2027": true,
+    "priority": 1,
+    "source": "github_readme",
+    "posted": "Dec 18",
+    "scraped_at": "2026-12-19T00:10:17",
+    "url": "https://go.vansh.nyc/25w?s=y"
+  },
+  {
+    "id": "e3fe25b5328ed926",
+    "company": "Apex Technology, Inc.",
+    "title": "Software Engineering Intern, FPGA",
+    "location": "Los Angeles, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 18",
+    "scraped_at": "2026-12-19T00:10:17",
+    "url": "https://go.vansh.nyc/25o?s=y"
+  },
+  {
+    "id": "74fd2234285cc3e5",
+    "company": "Evolve",
+    "title": "Front-End Software Engineering Intern (Summer 27')",
+    "location": "Waltham, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-17",
+    "scraped_at": "2026-12-19T00:10:17",
+    "url": "https://jobright.ai/jobs/info/6b25bedf14df4cb6e63c721d"
+  },
+  {
+    "id": "fa78411a47df1586",
+    "company": "Milwaukee Bucks Inc.",
+    "title": "Digital Platforms Developer Intern",
+    "location": "Milwaukee, WI",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-18",
+    "scraped_at": "2026-12-19T00:10:17",
+    "url": "https://jobright.ai/jobs/info/6b25d2e414df4cb6e63c786d"
+  },
+  {
+    "id": "12136360cb2d89a0",
+    "company": "Uber",
+    "title": "Software Engineering Intern (PhD)",
+    "location": "San Francisco, CA, United States",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-19T00:10:17",
+    "url": "https://iaziqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/306243"
+  },
+  {
+    "id": "d4eacc716465b838",
+    "company": "Virtu Financial",
+    "title": "Site Reliability Engineer Intern",
+    "location": "New York, NY",
+    "is_2027": true,
+    "priority": 2,
+    "source": "github_readme",
+    "posted": "Dec 17",
+    "scraped_at": "2026-12-19T00:10:17",
+    "url": "https://go.vansh.nyc/25r?s=y"
   }
 ]
