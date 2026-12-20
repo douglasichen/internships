@@ -100845,5 +100845,89 @@
     "posted": "2026-12-18",
     "scraped_at": "2026-12-19T15:58:49",
     "url": "https://jobright.ai/jobs/info/6b25e9656b78cb63837089a0"
+  },
+  {
+    "id": "0899924840ccc452",
+    "company": "Ambiq Micro, Inc.",
+    "title": "MCU Software Security Summer Intern",
+    "location": "Austin, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-18",
+    "scraped_at": "2026-12-19T19:41:10",
+    "url": "https://startup.jobs/mcu-software-security-summer-intern-ambiq-micro-inc-11092847"
+  },
+  {
+    "id": "f9b08f01cfdb4834",
+    "company": "EntropyDB",
+    "title": "Frontend Engineer (Intern)",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-19",
+    "scraped_at": "2026-12-19T19:41:10",
+    "url": "https://jobright.ai/jobs/info/6b26f9cf8adab3bec560eeb8"
+  },
+  {
+    "id": "c8258cf2113ebfca",
+    "company": "Hudson River Trading",
+    "title": "Software Engineer Intern, C++ or Python",
+    "location": "Austin, TX; Chicago, IL; New York, NY",
+    "is_2027": true,
+    "priority": 1,
+    "source": "github_readme",
+    "posted": "Jul 12",
+    "scraped_at": "2026-12-19T19:41:10",
+    "url": "https://go.vansh.nyc/25Z?s=y"
+  },
+  {
+    "id": "2cca5948846a8987",
+    "company": "Palantir Technologies",
+    "title": "Software Engineer, Internship - Privacy & Civil Liberties Engineering",
+    "location": "New York, United States",
+    "is_2027": true,
+    "priority": 1,
+    "source": "startupjobs",
+    "posted": "2016-10-06",
+    "scraped_at": "2026-12-19T19:41:10",
+    "url": "https://startup.jobs/software-engineer-internship-privacy-civil-liberties-engineering-palantir-40617"
+  },
+  {
+    "id": "2bd71e77103cb919",
+    "company": "Park My Ride, LLC",
+    "title": "Frontend Web Developer (Astro/Javascript) - Internship (USA ONLY)",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-19",
+    "scraped_at": "2026-12-19T19:41:10",
+    "url": "https://jobright.ai/jobs/info/6b26f0988c05d77f4126a9e2"
+  },
+  {
+    "id": "c07e07824039908c",
+    "company": "Qualcomm",
+    "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+    "location": "Salzburg, Austria",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-19T19:41:10",
+    "url": "https://app.eightfold.ai/careers/job/446722788318"
+  },
+  {
+    "id": "6a4c0d476b6459ca",
+    "company": "Setpoint Medical Corporation",
+    "title": "Software/Firmware Engineering Co-op",
+    "location": "Valencia, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 18",
+    "scraped_at": "2026-12-19T19:41:10",
+    "url": "https://go.vansh.nyc/26b?s=y"
   }
 ]
