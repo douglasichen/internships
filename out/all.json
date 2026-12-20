@@ -100929,5 +100929,29 @@
     "posted": "Dec 18",
     "scraped_at": "2026-12-19T19:41:10",
     "url": "https://go.vansh.nyc/26b?s=y"
+  },
+  {
+    "id": "5e6d9ec6e3bbb31b",
+    "company": "TikTok",
+    "title": "Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-20",
+    "scraped_at": "2026-12-20T12:32:06",
+    "url": "https://jobright.ai/jobs/info/6b27ca568c05d77f4126c0aa"
+  },
+  {
+    "id": "3f2d73400c687633",
+    "company": "TikTok",
+    "title": "Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD)",
+    "location": "San Jose, CA",
+    "is_2027": true,
+    "priority": 1,
+    "source": "jobright",
+    "posted": "2026-12-20",
+    "scraped_at": "2026-12-20T12:32:06",
+    "url": "https://jobright.ai/jobs/info/6b27cb59b389ac6326ac7cd2"
   }
 ]
