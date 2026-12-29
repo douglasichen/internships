@@ -103593,5 +103593,89 @@
     "posted": "2026-11-06",
     "scraped_at": "2026-12-28T20:04:51",
     "url": "https://jobright.ai/jobs/info/6afb3a8004af1c9f075c5708"
+  },
+  {
+    "id": "e5fdc976a12ac426",
+    "company": "Cologix",
+    "title": "Software Development Intern, Data Center AI",
+    "location": "Columbus, OH",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 28",
+    "scraped_at": "2026-12-28T23:48:42",
+    "url": "https://go.vansh.nyc/2ce?s=y"
+  },
+  {
+    "id": "2d669085ccc8c674",
+    "company": "Cologix, Inc.",
+    "title": "Data Center AI and Software Development Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-28",
+    "scraped_at": "2026-12-28T23:48:42",
+    "url": "https://jobright.ai/jobs/info/6b32eee9a1c613142a3bcbc5"
+  },
+  {
+    "id": "b85d7612ef4ce583",
+    "company": "CustomShow",
+    "title": "Software Development Intern",
+    "location": "New York, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2014-03-13",
+    "scraped_at": "2026-12-28T23:48:42",
+    "url": "https://startup.jobs/software-development-intern-customshow-11461073"
+  },
+  {
+    "id": "c86f9a180a422245",
+    "company": "Murata Americas",
+    "title": "Test Engineering Software Development Intern",
+    "location": "Nashua, NH",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 28",
+    "scraped_at": "2026-12-28T23:48:42",
+    "url": "https://go.vansh.nyc/2cb?s=y"
+  },
+  {
+    "id": "2559b6f393fb1e8b",
+    "company": "Paylocity",
+    "title": "Implementation Software Engineer Intern",
+    "location": "Schaumburg, IL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 21",
+    "scraped_at": "2026-12-28T23:48:42",
+    "url": "https://go.vansh.nyc/2cj?s=y"
+  },
+  {
+    "id": "ec26503b13b96a74",
+    "company": "Redwire",
+    "title": "Intern - Software Engineer - Summer 2027",
+    "location": "Centennial, CO; Denver, CO",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-28",
+    "scraped_at": "2026-12-28T23:48:42",
+    "url": "https://jobright.ai/jobs/info/6b32e80f76ff64cd1eb52a43"
+  },
+  {
+    "id": "94b9f76c04779224",
+    "company": "Redwire",
+    "title": "Software Engineer Intern",
+    "location": "Centennial, CO",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 28",
+    "scraped_at": "2026-12-28T23:48:42",
+    "url": "https://go.vansh.nyc/2ch?s=y"
   }
 ]
