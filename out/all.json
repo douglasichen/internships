@@ -103677,5 +103677,29 @@
     "posted": "Dec 28",
     "scraped_at": "2026-12-28T23:48:42",
     "url": "https://go.vansh.nyc/2ch?s=y"
+  },
+  {
+    "id": "aea0fc52bfb19564",
+    "company": "Michaels Stores",
+    "title": "Intern - Digital Software Engineering",
+    "location": "Irving, TX",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-26",
+    "scraped_at": "2026-12-29T04:58:33",
+    "url": "https://jobright.ai/jobs/info/6afb3fbb7d1820d918c28194"
+  },
+  {
+    "id": "75a4ce20cd93918c",
+    "company": "SiTime Corporation",
+    "title": "Intern, Validation and Software",
+    "location": "Tempe, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-10-16",
+    "scraped_at": "2026-12-29T04:58:33",
+    "url": "https://startup.jobs/intern-validation-and-software-sitime-corporation-2-11383731"
   }
 ]
