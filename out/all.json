@@ -104409,5 +104409,29 @@
     "posted": "Dec 28",
     "scraped_at": "2026-12-29T23:48:14",
     "url": "https://go.vansh.nyc/2cT?s=y"
+  },
+  {
+    "id": "443a044d5cf398a6",
+    "company": "DC Water",
+    "title": "601003-087:Summer Intern, IT-Infrastructure",
+    "location": "Washington, DC",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-29",
+    "scraped_at": "2026-12-30T04:54:03",
+    "url": "https://jobright.ai/jobs/info/6b34a325cf95b79b8de66fdd"
+  },
+  {
+    "id": "e6bbc7f4cea4eee4",
+    "company": "DC Water",
+    "title": "601003-090:Summer Intern, IT-Infrastructure",
+    "location": "Washington, DC",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-29",
+    "scraped_at": "2026-12-30T04:54:03",
+    "url": "https://jobright.ai/jobs/info/6b34a333266ae79a6dd843d8"
   }
 ]
