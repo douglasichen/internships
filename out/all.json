@@ -104301,5 +104301,113 @@
     "posted": "Nov 21",
     "scraped_at": "2026-12-29T20:15:07",
     "url": "https://go.vansh.nyc/2cA?s=y"
+  },
+  {
+    "id": "694809cce4f338bb",
+    "company": "Aptima Inc. (All )",
+    "title": "Software Engineer Intern (Summer 2027)",
+    "location": "Fairborn, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-11-24",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://startup.jobs/software-engineer-intern-summer-2027-aptima-inc-all-11295451"
+  },
+  {
+    "id": "7bfaebc7b3577749",
+    "company": "Calibrex",
+    "title": "Machine Learning Intern (Cameras)",
+    "location": "New York, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-15",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://jobright.ai/jobs/info/6b344f7829124bfbce9bdbd5"
+  },
+  {
+    "id": "dcaf3951232f6d89",
+    "company": "Complication",
+    "title": "AI/ML Research Intern",
+    "location": "Berkeley, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-27",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://jobright.ai/jobs/info/6b34715f266ae79a6dd83bba"
+  },
+  {
+    "id": "9923152b28b072a4",
+    "company": "Complication",
+    "title": "Legal AI/ML Research Intern",
+    "location": "Berkeley, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-27",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://jobright.ai/jobs/info/6b34715c8c97ce6de2979808"
+  },
+  {
+    "id": "3ee1ba5068b5c747",
+    "company": "Complication",
+    "title": "Software Engineering Intern, Product",
+    "location": "Berkeley, CA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-27",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://jobright.ai/jobs/info/6b347165cf95b79b8de66813"
+  },
+  {
+    "id": "d24b2f719a039cef",
+    "company": "Deep Infra",
+    "title": "Software Engineer Intern (Europe)",
+    "location": "Bulgaria",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-10-16",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://startup.jobs/software-engineer-intern-europe-deep-infra-11502943"
+  },
+  {
+    "id": "addc039edae52125",
+    "company": "Deep Infra",
+    "title": "Software Engineer Intern (US)",
+    "location": "Palo Alto, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-07-10",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://startup.jobs/software-engineer-intern-us-deep-infra-11502940"
+  },
+  {
+    "id": "af0277bb58cc9abb",
+    "company": "FastAI Consulting",
+    "title": "Machine Learning Engineer Intern / Junior",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-29",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://jobright.ai/jobs/info/6b345c2d8c97ce6de297948d"
+  },
+  {
+    "id": "708d96295c647f23",
+    "company": "Takeda",
+    "title": "AI/ML for Drug Discovery Intern",
+    "location": "Cambridge, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 28",
+    "scraped_at": "2026-12-29T23:48:14",
+    "url": "https://go.vansh.nyc/2cT?s=y"
   }
 ]
