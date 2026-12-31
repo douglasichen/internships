@@ -104721,5 +104721,89 @@
     "posted": "2026-12-30",
     "scraped_at": "2026-12-31T12:12:39",
     "url": "https://jobright.ai/jobs/info/6b3575c9dc2f7ffbf87d592c"
+  },
+  {
+    "id": "ebd805a27186969b",
+    "company": "Amazon",
+    "title": "Cloud Hardware Development Engineer intern, Summer 2027",
+    "location": "US, WA, Seattle",
+    "is_2027": true,
+    "priority": 1,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-31T15:29:09",
+    "url": "https://www.amazon.jobs/en/jobs/10640394/cloud-hardware-development-engineer-intern-summer-2027"
+  },
+  {
+    "id": "3255fb91e05c52dc",
+    "company": "CNH Industrial",
+    "title": "Firmware Software Intern",
+    "location": "Oak Brook, IL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "github_readme",
+    "posted": "Dec 31",
+    "scraped_at": "2026-12-31T15:29:09",
+    "url": "https://go.vansh.nyc/2dQ?s=y"
+  },
+  {
+    "id": "c80c705e51a9324b",
+    "company": "Marvell",
+    "title": "AMS CAD - ML/AI Developer Intern",
+    "location": "Ho Chi Minh",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-31T15:29:09",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/AMS-CAD---ML-AI-Developer-Intern_2604463"
+  },
+  {
+    "id": "e6d819f5106497a9",
+    "company": "Marvell",
+    "title": "Software/Firmware Intern",
+    "location": "Ho Chi Minh",
+    "is_2027": true,
+    "priority": 2,
+    "source": "ats_boards",
+    "posted": "",
+    "scraped_at": "2026-12-31T15:29:09",
+    "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Ho-Chi-Minh/Software-Firmware-Intern_2604634"
+  },
+  {
+    "id": "147911e0e33ff697",
+    "company": "Siemens",
+    "title": "Strategic Student Program: Software Development Intern (Summer 2027, EDA HAV)",
+    "location": "Burlington, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-10",
+    "scraped_at": "2026-12-31T15:29:09",
+    "url": "https://jobright.ai/jobs/info/6b3674234d43cd23618cdfaf"
+  },
+  {
+    "id": "713bdc41c9c4b696",
+    "company": "Siemens",
+    "title": "Strategic Student Program: Software Development Intern (Summer 2027, EDA)",
+    "location": "Burlington, MA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-11",
+    "scraped_at": "2026-12-31T15:29:09",
+    "url": "https://jobright.ai/jobs/info/6b36733ad5e448a481eb79ab"
+  },
+  {
+    "id": "d1590a3d7de5c354",
+    "company": "Siemens",
+    "title": "Strategic Student Program: Software Quality Assurance Intern (Summer 2027, EBS)",
+    "location": "Huntsville, AL",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-10",
+    "scraped_at": "2026-12-31T15:29:09",
+    "url": "https://jobright.ai/jobs/info/6b36741f2b2a00ec06fcc736"
   }
 ]
