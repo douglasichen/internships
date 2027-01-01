@@ -105057,5 +105057,17 @@
     "posted": "",
     "scraped_at": "2026-12-31T22:11:48",
     "url": "https://app.eightfold.ai/careers/job/446722038614"
+  },
+  {
+    "id": "00d0e86886510321",
+    "company": "The Church of Jesus Christ of Latter-day Saints",
+    "title": "2027 Software Engineer Technical Intern (May and August hires)",
+    "location": "Riverton, UT; Lehi, UT",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-31",
+    "scraped_at": "2027-01-01T04:25:00",
+    "url": "https://jobright.ai/jobs/info/6b373f0a4d43cd23618d0632"
   }
 ]
