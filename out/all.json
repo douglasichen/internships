@@ -105093,5 +105093,53 @@
     "posted": "2026-12-30",
     "scraped_at": "2027-01-01T10:54:54",
     "url": "https://jobright.ai/jobs/info/6b3788a52b2a00ec06fcf6a4"
+  },
+  {
+    "id": "9321dac1f32272b8",
+    "company": "Lanteris Space",
+    "title": "Flight Software Intern",
+    "location": "Houston, TX",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "45d",
+    "scraped_at": "2027-01-01T18:54:25",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575682"
+  },
+  {
+    "id": "5c3667489ea50d5c",
+    "company": "Lanteris Space",
+    "title": "Simulation and Modeling Software Intern",
+    "location": "Houston, TX",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "45d",
+    "scraped_at": "2027-01-01T18:54:25",
+    "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b0e24f83-6e4d-492d-9d6a-bc0fea197d6a&jobId=575683"
+  },
+  {
+    "id": "5edb68ea8227defa",
+    "company": "David McDavid Automotive Group",
+    "title": "Software Development Intern",
+    "location": "Sandy Springs, GA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-31",
+    "scraped_at": "2027-01-01T18:54:25",
+    "url": "https://jobright.ai/jobs/info/6b37fa37d5e448a481ebc10d"
+  },
+  {
+    "id": "93d3b1f30da6ff5b",
+    "company": "Ralliant",
+    "title": "Firmware Engineering Co-Op - Fall 2027",
+    "location": "Solon, OH",
+    "is_2027": true,
+    "priority": 3,
+    "source": "speedyapply",
+    "posted": "18d",
+    "scraped_at": "2027-01-01T18:54:25",
+    "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505"
   }
 ]
