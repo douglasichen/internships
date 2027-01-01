@@ -105021,5 +105021,41 @@
     "posted": "2026-12-31",
     "scraped_at": "2026-12-31T18:44:33",
     "url": "https://jobright.ai/jobs/info/6b36b2e22b2a00ec06fcd5f6"
+  },
+  {
+    "id": "581b9fec26958803",
+    "company": "Netrolynx AI",
+    "title": "Backend Developer Intern",
+    "location": "Poughkeepsie, NY",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-31",
+    "scraped_at": "2026-12-31T22:11:48",
+    "url": "https://jobright.ai/jobs/info/6b36d65d6887318a209d1920"
+  },
+  {
+    "id": "0aa466843fac642e",
+    "company": "Pulsewave",
+    "title": "AI Software Engineer Intern",
+    "location": "United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-31",
+    "scraped_at": "2026-12-31T22:11:48",
+    "url": "https://jobright.ai/jobs/info/6b36e2d0d5e448a481eb9422"
+  },
+  {
+    "id": "f5faf3edd0417166",
+    "company": "Qualcomm",
+    "title": "FY27 Intern - Firmware Engineering Internship - Canada (16 months)",
+    "location": "Toronto, Ontario, Canada",
+    "is_2027": true,
+    "priority": 2,
+    "source": "custom_boards",
+    "posted": "",
+    "scraped_at": "2026-12-31T22:11:48",
+    "url": "https://app.eightfold.ai/careers/job/446722038614"
   }
 ]
