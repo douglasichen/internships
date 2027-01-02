@@ -105189,5 +105189,53 @@
     "posted": "2026-03-05",
     "scraped_at": "2027-01-02T02:03:55",
     "url": "https://startup.jobs/software-engineer-intern-mantari-11317217"
+  },
+  {
+    "id": "984f8bd3e15e2b3b",
+    "company": "Astera Labs Early Career",
+    "title": "Platform Software Diagnostics Intern",
+    "location": "San Jose, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-08-27",
+    "scraped_at": "2027-01-02T06:53:21",
+    "url": "https://startup.jobs/platform-software-diagnostics-intern-astera-labs-early-career-com-11482380"
+  },
+  {
+    "id": "c92ee4e8067635a8",
+    "company": "CACI International Inc",
+    "title": "Software Engineering Co-op - Spring 2027",
+    "location": "King of Prussia, PA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-11-03",
+    "scraped_at": "2027-01-02T06:53:21",
+    "url": "https://jobright.ai/jobs/info/6b3894aadc2f7ffbf87dd2db"
+  },
+  {
+    "id": "65c6f1d206f52278",
+    "company": "Graphcore Early",
+    "title": "Cloud Software Engineering Intern",
+    "location": "Gda\u0144sk, Poland",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-12-02",
+    "scraped_at": "2027-01-02T06:53:21",
+    "url": "https://startup.jobs/cloud-software-engineering-intern-graphcore-early-11482480"
+  },
+  {
+    "id": "71d082373d13a6ae",
+    "company": "Second Foundation Tech",
+    "title": "Software Engineering Intern",
+    "location": "Prague, Czechia",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-03-20",
+    "scraped_at": "2027-01-02T06:53:21",
+    "url": "https://startup.jobs/software-engineering-intern-second-foundation-tech-11481792"
   }
 ]
