@@ -105177,5 +105177,17 @@
     "posted": "2026-12-31",
     "scraped_at": "2027-01-01T22:27:54",
     "url": "https://jobright.ai/jobs/info/6b382801d5e448a481ebc72c"
+  },
+  {
+    "id": "08163467fab75f65",
+    "company": "Mantari",
+    "title": "Software Engineer Intern",
+    "location": "Torrance, United States",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-03-05",
+    "scraped_at": "2027-01-02T02:03:55",
+    "url": "https://startup.jobs/software-engineer-intern-mantari-11317217"
   }
 ]
