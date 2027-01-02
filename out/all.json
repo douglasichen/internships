@@ -105141,5 +105141,41 @@
     "posted": "18d",
     "scraped_at": "2027-01-01T18:54:25",
     "url": "https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/10505"
+  },
+  {
+    "id": "01e5116d7fc267ab",
+    "company": "AEM",
+    "title": "Software Development Intern - Diver-Office/Field Product Update",
+    "location": "Delft, Netherlands",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-11-19",
+    "scraped_at": "2027-01-01T22:27:54",
+    "url": "https://startup.jobs/software-development-intern-diver-office-field-product-update-aem-11282811"
+  },
+  {
+    "id": "4433efc83f6f7478",
+    "company": "AEM",
+    "title": "Software Development Intern - Smart Field Planning & Routing Tool",
+    "location": "Delft, Netherlands",
+    "is_2027": true,
+    "priority": 3,
+    "source": "startupjobs",
+    "posted": "2026-11-19",
+    "scraped_at": "2027-01-01T22:27:54",
+    "url": "https://startup.jobs/software-development-intern-smart-field-planning-routing-tool-aem-11282815"
+  },
+  {
+    "id": "ca7028e516a18147",
+    "company": "Asbury Automotive Group",
+    "title": "Software Development Intern",
+    "location": "Sandy Springs, GA",
+    "is_2027": true,
+    "priority": 3,
+    "source": "jobright",
+    "posted": "2026-12-31",
+    "scraped_at": "2027-01-01T22:27:54",
+    "url": "https://jobright.ai/jobs/info/6b382801d5e448a481ebc72c"
   }
 ]
